@@ -1,0 +1,23 @@
+:root { font: 16px/1.5 system-ui, sans-serif; color: #17212b; background: #fff; --line: #d5dbe1; --brand: #0b4f6c; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1080px; margin: auto; padding: 24px 16px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { margin: 0; } h2 { margin-top: 0; }
+button, input, select { font: inherit; min-height: 44px; padding: 8px 14px; border: 1px solid #8795a1; border-radius: 6px; background: #fff; color: inherit; }
+button { cursor: pointer; } button:disabled { opacity: .5; cursor: default; }
+.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+.summary { display: flex; flex-wrap: wrap; gap: 12px 36px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.summary dt { font-size: 14px; } .summary dd { margin: 0; font-size: 20px; font-weight: 700; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 24px; }
+.rows { list-style: none; padding: 0; }
+.rows button { display: grid; grid-template-columns: 1fr auto; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 12px 4px; }
+.rows button:hover { background: #f3f6f8; } .rows strong { grid-column: 1 / -1; }
+form { display: grid; gap: 14px; } form label, article label { display: grid; gap: 4px; } form button { justify-self: start; }
+fieldset { display: grid; gap: 10px; border: 1px solid var(--line); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; } th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+.total { font-size: 28px; font-weight: 700; margin: 8px 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 16px; }
+.error { background: #fdecea; color: #8a1c12; padding: 12px; border-radius: 6px; } .hint { color: #7a4b00; }
+@media (max-width: 720px) { .columns { grid-template-columns: 1fr; } }
