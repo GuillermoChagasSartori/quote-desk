@@ -1,0 +1,7 @@
+# Local PostgreSQL only. The password below is for this container and nothing else.
+services:
+  db:
+    image: postgres:17-alpine
+    environment: { POSTGRES_USER: quotes, POSTGRES_PASSWORD: local-only, POSTGRES_DB: quotes }
+    ports: ["127.0.0.1:5544:5432"]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U quotes"], interval: 2s, timeout: 3s, retries: 20 }

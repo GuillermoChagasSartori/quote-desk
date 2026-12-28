@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/api/">
+    <Project Path="api/QuoteDesk.Api/QuoteDesk.Api.csproj" />
+    <Project Path="api/QuoteDesk.Tests/QuoteDesk.Tests.csproj" />
+  </Folder>
+</Solution>
